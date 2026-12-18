@@ -1,395 +1,228 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Homi Energy Loop </title>
-
-  <link href="static/assets/img/homi_icon.ico" rel="icon">
-  <link href="static/assets/img/Homi Logo.png" rel="apple-touch-icon">
-
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700|Nunito:300,400,600,700|Poppins:300,400,500,600,700" rel="stylesheet">
-  <link href="static/assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="static/assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="static/assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="static/assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="static/assets/vendor/remixicon/remixicon.css" rel="stylesheet">
-  <link href="static/assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="static/assets/css/style.css" rel="stylesheet">
-  <link href="static/assets/css/custom.css" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Homi Energy Loop | Power electronics, motor control and electrical machines</title>
+<meta name="description" content="Homi Energy Loop designs power conversion systems, controller boards, battery management, motor control and electrical machines for EVs, renewables, data centres and research labs.">
+<meta property="og:title" content="Homi Energy Loop">
+<meta property="og:description" content="Engineering intelligent power for a sustainable future.">
+<meta property="og:image" content="https://homienergy.com/assets/img/controller-test-bench.jpg">
+<meta name="theme-color" content="#3e9136">
+<link rel="icon" href="assets/img/favicon.ico">
+<link rel="apple-touch-icon" href="assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
 </head>
-
 <body>
-
-  <!-- ======= Header ======= -->
-  <header id="header" class="header fixed-top">
-    <div class="container-fluid container-xl d-flex align-items-center justify-content-between">
-      <a href="index.html" class="logo d-flex align-items-center">
-        <img src="static/assets/img/Homi Logo.png" alt="">
-        <span>Homi Energy Loop</span>
-      </a>
-
-      <nav id="navbar" class="navbar">
-        <ul id="navList">
-          <li><a class="nav-link scrollto active" href="index.html">Home</a></li>
-          <li><a class="nav-link scrollto" href="#about">About us</a></li>
-          <li class="dropdown"><a href="#"><span>Products</span> <i class="bi bi-chevron-down"></i></a>
-            <ul>
-              <li><a>Dual Active Bridge Converters</a></li>
-              <li><a>Battery Management Systems</a></li>
-              <li><a>Power Factor Converters</a></li>
-              <li><a>Active Frontend Converters</a></li>
-              <li><a>Motor Control Solutions</a></li>
-            </ul>
-          </li>
-          <li><a class="nav-link scrollto" href="#contact">Contact</a></li>
-          <span id="userMenu"></span>
-        </ul>
-        <i class="bi bi-list mobile-nav-toggle"></i>
-      </nav>
-    </div>
-  </header>
-  <!-- End Header -->
-
-  <!-- ======= Hero Section ======= -->
-  <section id="hero" class="hero d-flex align-items-center">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-6 d-flex flex-column justify-content-center">
-          <h1 data-aos="fade-up">Engineering Intelligent Power solutions for the Future</h1>
-          <h2 data-aos="fade-up" data-aos-delay="400">
-            Homi Energy develops advanced solutions in power electronics,
-             and motor control to enable intelligent, efficient, and sustainable 
-             energy systems.
-          </h2>
-          <div data-aos="fade-up" data-aos-delay="600">
-            <div class="text-center text-lg-start">
-              <a href="#about" class="btn-get-started scrollto d-inline-flex align-items-center justify-content-center align-self-center">
-                <span>Get Started</span>
-                <i class="bi bi-arrow-right"></i>
-              </a>
-            </div>
-          </div>
-        </div>
-        <div class="col-lg-6 hero-img" data-aos="zoom-out" data-aos-delay="200">
-          <img src="static/assets/img/hero-bg1.png" class="img-fluid" alt="">
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- End Hero -->
-
-  <!-- ======= Sliding Gallery Section ======= -->
-<section id="gallery" class="gallery">
-
-  <div class="container" data-aos="fade-up">
-
-    <header class="section-header">
-      
-      <p>Our Products</p>
-    </header>
-
-    <div class="swiper gallery-slider">
-
-      <div class="swiper-wrapper">
-
-        <div class="swiper-slide">
-          <figure>
-             <a href="static/assets/img/gallery/g1.jpg" class="glightbox">
-            <img src="static/assets/img/gallery/g1.jpg" class="img-fluid">
-          </a>
-          </figure>
-        </div>
-
-        <div class="swiper-slide">
-        
-          <figure>
-              <a href="static/assets/img/gallery/g2.jpg" class="glightbox">
-            <img src="static/assets/img/gallery/g2.jpg" class="img-fluid">
-          </a>
-          </figure>
-        </div>
-
-        <div class="swiper-slide">
-       
-          <figure>
-               <a href="static/assets/img/gallery/g3.jpg" class="glightbox">
-            <img src="static/assets/img/gallery/g3.jpg" class="img-fluid">
-          </a>
-          </figure>
-        </div>
-
-        <div class="swiper-slide">
-         <figure>
-           <a href="static/assets/img/gallery/g4.jpg" class="glightbox">
-            <img src="static/assets/img/gallery/g4.jpg" class="img-fluid">
-          </a>
-          <figcaption>Motor Controller Board</figcaption>
-         </figure>
-        </div>
-
-        <div class="swiper-slide">
-         <figure>
-           <a href="static/assets/img/gallery/g5.jpg" class="glightbox">
-            <img src="static/assets/img/gallery/g5.jpg" class="img-fluid">
-          </a>
-         </figure>
-        </div>
-
-        <div class="swiper-slide">
-          <figure>
-            <a href="static/assets/img/gallery/g6.jpg" class="glightbox">
-            <img src="static/assets/img/gallery/g6.jpg" class="img-fluid">
-          </a>
-          </figure>
-        </div>
-
-      </div>
-
-      <div class="swiper-pagination"></div>
-
-    </div>
-
+<!-- The words, photos and products on this page come from content.js. Edit that file, not this one. -->
+<header id="hdr">
+  <div class="hrow">
+    <a class="logo" href="#top" aria-label="Homi Energy Loop home"><img src="assets/img/logo.png" width="102" height="54" alt="Homi Energy Loop"></a>
+    <nav class="main" aria-label="Main">
+      <div class="mm"><button class="nl" aria-haspopup="true">Technology <svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><div class="mpanel" id="mpanel"></div></div>
+      <a class="nl" href="#method">How we work</a>
+      <a class="nl" href="#chain">Energy chain</a>
+      <a class="nl" href="#applications">Applications</a>
+      <a class="nl" href="#partners">Partners</a>
+      <a class="nl" href="#contact">Contact</a>
+      <button class="ib" id="snd" aria-label="Turn click sounds off" title="Click sounds"></button>
+      <button class="nl login" id="loginBtn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg>Log in</button>
+      <a class="btn btn-o hcta" href="#contact">Request a consultation</a>
+      <button class="ib burger" id="burger" aria-label="Open menu"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18" stroke="currentColor" stroke-width="2"/></svg></button>
+    </nav>
   </div>
+</header>
+<div class="mnav" id="mnav" hidden>
+  <button class="ib mclose" id="mclose" aria-label="Close menu"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19" stroke="currentColor" stroke-width="2"/></svg></button>
+  <a class="ml" href="#technology">Technology</a><a class="ml" href="#method">How we work</a><a class="ml" href="#chain">Energy chain</a><a class="ml" href="#applications">Applications</a><a class="ml" href="#partners">Partners</a><a class="ml" href="#contact">Contact</a>
+  <button class="btn btn-g" id="mlogin">Log in</button>
+  <a class="btn btn-o" href="#contact">Request a consultation</a>
+</div>
 
+<section class="hero" id="top">
+  <div class="reel" id="reel"></div>
+  <div class="shade"></div><div class="grain"></div>
+  <canvas id="loopc" aria-hidden="true"></canvas>
+  <div class="htext"><div>
+    <h1><span class="rise" style="display:block">Engineering intelligent power</span><span class="rise gtext" style="display:block;animation-delay:.12s">for a sustainable future</span></h1>
+    <p class="sub rise" style="animation-delay:.3s">We turn advanced research in power electronics, motor control and electrical machines into working hardware for real energy systems.</p>
+    <div class="hbtns rise" style="animation-delay:.45s">
+      <a class="btn btn-o mag" href="#contact">Request a technical consultation <svg viewBox="0 0 20 20"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+      <a class="btn btn-l mag" href="#technology">Explore our technology</a>
+    </div>
+  </div></div>
+  <div class="rctl" id="rctl">
+    <div class="rbars" id="rbars"></div>
+    <div class="rcap" id="rcap"></div>
+    <button class="ib rpause" id="rpause" aria-label="Pause reel"></button>
+  </div>
 </section>
 
-<!--End of Gallery section -->>
+<div class="ticker" aria-label="Capabilities"><div class="ttrack" id="ttrack"></div></div>
 
+<main id="main">
+<div class="wire" aria-hidden="true"><div class="wfill" id="wfill"></div></div>
 
-  <main id="main">
-    
-    <!-- ======= About Section ======= -->
-    <section id="about" class="about">
-      <div class="container" data-aos="fade-up">
-        <div class="row gx-0">
-          <div class="col-lg-6 d-flex flex-column justify-content-center" data-aos="fade-up" data-aos-delay="200">
-            <div class="content">
-              <h3>Our Mission</h3>
-              
-              <p>
-               At Homi Energy, we design and engineer advanced power conversion systems for the world’s
-                most demanding applications — from electric vehicles and solar energy to AI data centers, 
-                servers, and battery technologies. By delivering cutting-edge converters, intelligent controller boards,
-                 and customized solutions for academia and industry, we drive innovation, efficiency, and sustainability 
-                 across the global energy landscape.
-              </p>
-              <div class="text-center text-lg-start">
-                <a href="#" class="btn-read-more d-inline-flex align-items-center justify-content-center align-self-center">
-                  <span>Read More</span>
-                  <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-6 d-flex align-items-center" data-aos="zoom-out" data-aos-delay="200">
-            <img src="static/assets/img/about.jpg" class="img-fluid" alt="">
-          </div>
-        </div>
+<section class="band" id="about" data-node>
+  <div class="wrap">
+    <div class="who">
+      <div>
+        <div class="kick">Who we are</div>
+        <h2>Where research becomes <span class="gtext">working hardware</span></h2>
+        <p class="lead">Many promising energy technologies never leave the lab because no one carries them through engineering and into the market. Homi Energy Loop was set up to close that gap.</p>
+        <p class="lead">We design advanced power conversion systems, intelligent controller boards and custom solutions for electric vehicles, solar energy, data centres, servers and battery technology, for industry and academia alike.</p>
       </div>
-    </section>
+      <div class="whoimg"><img src="assets/img/controller-test-bench.jpg" loading="lazy" alt="Homi controller board on a test bench"><div class="glass"><b>Built and tested on our own bench</b>Controller and power boards go from design to prototype to test in one team.</div></div>
+    </div>
+    <div class="three">
+      <div class="tcard"><svg viewBox="0 0 44 44" fill="none" stroke-width="2.2" stroke-linecap="round"><path d="M16 6h12M19 6v12L9 36a3 3 0 0 0 2.6 4.5h20.8A3 3 0 0 0 35 36L25 18V6" stroke="#3e9136"/><path d="M13 30h18" stroke="#e96020"/></svg><h3>Research-driven</h3><p>Our technology stands on years of scientific and engineering research, not off-the-shelf reference designs.</p></div>
+      <div class="tcard"><svg viewBox="0 0 44 44" fill="none" stroke-width="2.2" stroke-linecap="round"><circle cx="14" cy="15" r="5" stroke="#3e9136"/><circle cx="30" cy="15" r="5" stroke="#3e9136"/><circle cx="22" cy="30" r="5" stroke="#e96020"/><path d="M18 19l2 6m6-6-2 6" stroke="#3e9136"/></svg><h3>One connected team</h3><p>IIT researchers, engineers and industry experts solving real-world energy problems together.</p></div>
+      <div class="tcard"><svg viewBox="0 0 44 44" fill="none" stroke-width="2.2" stroke-linecap="round"><path d="M22 40V20" stroke="#3e9136"/><path d="M22 24c-8 0-13-5-13-13 8 0 13 5 13 13zM22 20c0-7 4-12 12-12 0 7-4 12-12 12z" stroke="#3e9136"/><path d="M14 40h16" stroke="#e96020"/></svg><h3>Building sustainable energy</h3><p>From generators to power electronics and renewable systems, technology for a cleaner future.</p></div>
+    </div>
+  </div>
+</section>
 
-     <section id="about" class="about">
-      <div class="container" data-aos="fade-up">
-        <div class="row gx-0">
-          <div class="col-lg-6 d-flex flex-column justify-content-center" data-aos="fade-up" data-aos-delay="200">
-            <div class="content">
-              <h3>Our Vission</h3>
-              
-              <p>
-               Homi Energy envisions a world powered by intelligent, sustainable, and efficient energy systems.
-                We strive to be a global leader in advanced power conversion and control technologies, enabling
-                 breakthroughs in electric mobility, renewable energy, AI-driven infrastructure, 
-                 and next-generation battery solutions. By bridging academia and industry, we aim to accelerate
-                  innovation and create a cleaner, smarter, and more connected future.
-              </p>
-              <div class="text-center text-lg-start">
-                <a href="#" class="btn-read-more d-inline-flex align-items-center justify-content-center align-self-center">
-                  <span>Read More</span>
-                  <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
-            </div>
-          </div>
+<div class="wave" aria-hidden="true" style="background:#fff"><svg viewBox="0 0 1600 40" preserveAspectRatio="none"><path d="M0 20 Q50 0 100 20 T200 20 T300 20 T400 20 T500 20 T600 20 T700 20 T800 20 T900 20 T1000 20 T1100 20 T1200 20 T1300 20 T1400 20 T1500 20 T1600 20 V40 H0Z" fill="#f4f8f1"/></svg></div>
 
-          <div class="col-lg-6 d-flex align-items-center" data-aos="zoom-out" data-aos-delay="200">
-            <img src="static/assets/img/about.jpg" class="img-fluid" alt="">
-          </div>
-        </div>
+<section class="band method" id="method" data-node>
+  <div class="wrap">
+    <div class="kick">How we work</div>
+    <h2>The <span class="gtext">HOMI</span> method</h2>
+    <p class="lead">Four steps, one team. An idea never gets handed over and lost between the lab and the field.</p>
+    <div class="mgrid">
+      <div class="mvis" id="mvis">
+        <div class="bigl" id="bigl">H</div>
+        <div class="mletters" id="mlet"><i class="on">H</i><i>O</i><i>M</i><i>I</i></div>
       </div>
-    </section>
-
-    <!-- End About Section -->
-
-    <!-- ======= Contact Section ======= -->
-   <section id="contact" class="contact">
-  <div class="container" data-aos="fade-up">
-    <header class="section-header">
-      <h2>Contact</h2>
-      <p>Contact Us</p>
-    </header>
-
-    <div class="row gy-4">
-      <!-- Contact Info Column -->
-      <div class="col-lg-6">
-        <div class="row gy-4">
-          <div class="col-md-6">
-            <div class="info-box">
-              <i class="bi bi-geo-alt"></i>
-              <h3>Address</h3>
-              <p>1713/4100,<br>Jagannathpur Junction,<br>NH-16 Bypass Road
-                <br>Brahmapur-760010, Odisha India
-                <br>GSTIN: 21AAOFH6235L1Z7
-              </p>
-            </div>
-          </div> <!-- Close Address col-md-6 -->
-
-          <div class="col-md-6">
-            <div class="info-box">
-              <i class="bi bi-telephone"></i>
-              <h3>Call Us</h3>
-              <p>+91 7077837644</p>
-              <p>+91 9165299303</p>
-            </div>
-          </div>
-
-          <div class="col-md-6">
-            <div class="info-box">
-              <i class="bi bi-envelope"></i>
-              <h3>Email Us</h3>
-              <p>homienergyloop@gmail.com</p>
-            </div>
-          </div>
-
-          <div class="col-md-6">
-            <div class="info-box">
-              <i class="bi bi-clock"></i>
-              <h3>Open Hours</h3>
-              <p>Mon - Fri<br>9:00AM - 5:00PM</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Contact Form Column -->
-      <div class="col-lg-6">
-        <form id="contactForm" class="php-email-form">
-          <div class="row gy-4">
-            <div class="col-md-6">
-              <input type="text" name="name" id="name" class="form-control" placeholder="Your Name" required>
-            </div>
-            <div class="col-md-6">
-              <input type="email" name="email" id="email" class="form-control" placeholder="Your Email" required>
-            </div>
-            <div class="col-md-12">
-              <input type="text" name="subject" id="subject" class="form-control" placeholder="Subject" required>
-            </div>
-            <div class="col-md-12">
-              <textarea name="message" id="message" class="form-control" rows="6" placeholder="Message" required></textarea>
-            </div>
-            <div class="col-md-12 text-center">
-              <div class="loading" style="display:none;">Loading...</div>
-              <div class="error-message text-danger"></div>
-              <div class="sent-message text-success"></div>
-              <button type="submit">Send Message</button>
-            </div>
-          </div>
-        </form>
+      <div>
+        <div class="step on"><div class="n">H · Hypothesise</div><h3>Start from the physics</h3><p>Every product begins with modelling and simulation, drawing on research from our IIT and academic collaborators.</p></div>
+        <div class="step"><div class="n">O · Optimise</div><h3>Design the whole power stage</h3><p>Topology, magnetics, control loops and protection are designed together and tuned for efficiency, not bolted on later.</p></div>
+        <div class="step"><div class="n">M · Make</div><h3>Build real hardware</h3><p>We lay out and assemble our own converter and controller boards, so concepts become working prototypes quickly.</p></div>
+        <div class="step"><div class="n">I · Implement</div><h3>Test, then put it to work</h3><p>Waveforms, efficiency and heat are measured on the bench before systems go into EVs, renewable plants, industry and research labs.</p></div>
       </div>
     </div>
   </div>
 </section>
-    <!-- End Contact Section -->
 
-  </main>
+<section class="band" id="technology" data-node>
+  <div class="wrap">
+    <div class="kick">Technology</div>
+    <h2>What we build</h2>
+    <p class="lead">Power conversion, storage and drive technology, from single boards to complete systems, and custom-designed when off-the-shelf won't do.</p>
+    <div class="pgrid" id="pgrid"></div>
+  </div>
+</section>
+<dialog id="dlg"></dialog>
 
-  <!-- ======= Footer ======= -->
-  <footer id="footer" class="footer">
-    <div class="container">
-      <div class="copyright">
-        &copy; Copyright <strong><span>Homi Energy Loop LLP.</span></strong>. All Rights Reserved
-      </div>
+<section class="chain" id="chain" data-node>
+  <div class="cpin">
+    <div class="wrap" style="width:100%">
+      <div class="kick">Energy chain</div>
+      <h2>Where we fit, from source to motion</h2>
+      <p class="lead">Keep scrolling: the energy moves one stage at a time, and each stage shows the Homi technology behind it.</p>
+      <div class="crow" id="crow"><div class="cline"><b id="cfill"></b></div></div>
+      <div class="ccard"><div class="cimg" id="cimg"></div><div class="ctxt" id="ctxt" aria-live="polite"></div></div>
     </div>
-  </footer>
+  </div>
+</section>
 
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+<section class="band" id="applications" data-node>
+  <div class="wrap">
+    <div class="kick">Applications</div>
+    <h2>Where our technology works</h2>
+    <p class="lead">The same core expertise serves very different industries.</p>
+    <div class="car" data-car>
+      <button class="arw l" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button>
+      <div class="track" id="atrack"></div>
+      <button class="arw r" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button>
+      <div class="cdots"></div>
+    </div>
+  </div>
+</section>
 
-  <!-- Vendor JS -->
-  <script src="static/assets/vendor/aos/aos.js"></script>
-  <script src="static/assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="static/assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="static/assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="static/assets/js/main.js"></script>
+<section class="band lab" id="lab" data-node>
+  <div class="wrap">
+    <div class="kick">From our lab</div>
+    <h2>Hardware we have designed and built</h2>
+    <div class="car" data-car>
+      <button class="arw l" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button>
+      <div class="track" id="ltrack"></div>
+      <button class="arw r" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button>
+      <div class="cdots"></div>
+    </div>
+  </div>
+</section>
 
-  <!-- ======= Dynamic + Contact JS ======= -->
-  <script>
-    const API_URL = "https://api.ktpl.in"; // your backend
+<section class="band" id="partners" data-node>
+  <div class="wrap">
+    <div class="kick">Who we work with</div>
+    <h2>Two kinds of partners, one team</h2>
+    <p class="lead">We work with research institutions and with industry, and carry ideas between the two.</p>
+    <div class="pw">
+      <div class="pwc"><div class="ph"><img src="assets/img/dsp-control-board.jpg" alt="DSP control board" loading="lazy"><span>Research and academia</span></div><div class="pwb"><h3>For institutes and labs</h3><p class="who2">IITs, NITs, universities and research laboratories</p><ul>
+        <li><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="#e9f1e5"/><path d="M6 10l3 3 5-6" fill="none" stroke="#3e9136" stroke-width="2"/></svg>Research hardware and controller boards for experiments</li>
+        <li><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="#e9f1e5"/><path d="M6 10l3 3 5-6" fill="none" stroke="#3e9136" stroke-width="2"/></svg>Custom lab setups for power electronics and drives</li>
+        <li><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="#e9f1e5"/><path d="M6 10l3 3 5-6" fill="none" stroke="#3e9136" stroke-width="2"/></svg>Joint research and turning research into products</li></ul></div></div>
+      <div class="pwc"><div class="ph"><img src="assets/img/industrial-motor.jpg" alt="Engineer wiring an industrial motor" loading="lazy"><span>Industry</span></div><div class="pwb"><h3>For companies building products</h3><p class="who2">OEMs, startups, renewable energy and technology companies</p><ul>
+        <li><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="#fdeee5"/><path d="M6 10l3 3 5-6" fill="none" stroke="#e96020" stroke-width="2"/></svg>Product development from concept to working hardware</li>
+        <li><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="#fdeee5"/><path d="M6 10l3 3 5-6" fill="none" stroke="#e96020" stroke-width="2"/></svg>Custom power electronics and engineering solutions</li>
+        <li><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="#fdeee5"/><path d="M6 10l3 3 5-6" fill="none" stroke="#e96020" stroke-width="2"/></svg>Specialised electronics sourcing and renewable technology implementation</li></ul></div></div>
+    </div>
+  </div>
+</section>
 
-    // --- User Menu ---
-    const userMenu = document.getElementById("userMenu");
-    const username = localStorage.getItem("username");
-    if (username) {
-      userMenu.innerHTML = `
-        <li class="dropdown">
-          <a href="#"><span>Hello ${username}</span> <i class="bi bi-chevron-down"></i></a>
-          <ul>
-            <li><a href="profile.html">Profile</a></li>
-            <li><a href="#" id="logoutBtn">Logout</a></li>
-          </ul>
-        </li>`;
-    } else {
-      userMenu.innerHTML = `<li><a class="getstarted scrollto" href="login.html">Log in</a></li>`;
-    }
+<section class="band vision" data-node>
+  <svg class="inf" viewBox="0 0 400 200" aria-hidden="true"><path d="M200 100C160 40 60 30 50 100s110 60 150 0 140-70 150 0-110 60-150 0" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round"/></svg>
+  <div class="wrap">
+    <div class="k">Our vision</div>
+    <h2>A world powered by intelligent, sustainable and efficient energy.</h2>
+    <p>We aim to lead in power conversion and control, enabling breakthroughs in electric mobility, renewable energy, AI-driven infrastructure and next-generation batteries, by bridging academia and industry.</p>
+  </div>
+</section>
 
-    document.addEventListener("click", (e) => {
-      if (e.target && e.target.id === "logoutBtn") {
-        e.preventDefault();
-        localStorage.removeItem("username");
-        localStorage.setItem("flash", "You have been logged out.");
-        window.location.href = "home.html";
-      }
-    });
+<section class="band" id="contact" data-node>
+  <div class="wrap cgrid">
+    <div>
+      <div class="kick">Contact</div>
+      <h2>Tell us what you're building</h2>
+      <p class="lead">Product enquiry, technical consultation or a full development project. Our engineers will get back to you.</p>
+      <div class="cdet" id="cdet"></div>
+    </div>
+    <form id="form">
+      <div class="fl">What do you need?
+        <div class="need">
+          <label><input type="radio" name="need" value="product" checked><span>Product enquiry</span></label>
+          <label><input type="radio" name="need" value="consult"><span>Technical consultation</span></label>
+          <label><input type="radio" name="need" value="dev"><span>Product development</span></label>
+          <label><input type="radio" name="need" value="team"><span>Talk to the team</span></label>
+        </div>
+      </div>
+      <div class="f2"><label class="fl">Name<input id="fn" required autocomplete="name"></label><label class="fl">Email<input id="fe" type="email" required autocomplete="email"></label></div>
+      <div class="f2"><label class="fl">Organisation<input id="fo" autocomplete="organization"></label><label class="fl">Phone<input id="fp" type="tel" autocomplete="tel"></label></div>
+      <label class="fl">Project details<textarea id="fm" rows="4" placeholder="Power level, voltage, application, timeline"></textarea></label>
+      <div><button class="btn btn-o" type="submit">Send enquiry <svg viewBox="0 0 20 20"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></div>
+      <p class="fmsg" id="fmsg" aria-live="polite" hidden></p>
+    </form>
+  </div>
+</section>
+</main>
 
-    // --- Contact Form ---
-    const form = document.getElementById("contactForm");
-    const loading = document.querySelector(".loading");
-    const errorMsg = document.querySelector(".error-message");
-    const successMsg = document.querySelector(".sent-message");
+<footer>
+  <div class="frow">
+    <div><img src="assets/img/logo.png" alt="Homi Energy Loop" loading="lazy"><p style="margin-top:14px;max-width:340px">Power electronics, motor control and electrical machines for intelligent, sustainable energy systems.</p></div>
+    <div><h4>Company</h4><a href="#about">Who we are</a><a href="#method">How we work</a><a href="#partners">Partners</a><a href="#contact">Contact</a></div>
+    <div><h4>Technology</h4><a href="#technology">Products</a><a href="#chain">Energy chain</a><a href="#applications">Applications</a><a href="#lab">From our lab</a></div>
+  </div>
+  <div class="fbot"><span>&copy; <span id="year">2026</span> Homi Energy Loop LLP. All rights reserved.</span><span id="gstin"></span></div>
+</footer>
 
-    form.addEventListener("submit", async (e) => {
-      e.preventDefault();
-      loading.style.display = "block";
-      errorMsg.textContent = "";
-      successMsg.textContent = "";
+<dialog id="lg" class="lg"><div style="padding:28px;position:relative"><button class="dx" data-close aria-label="Close" style="top:16px;right:16px;box-shadow:none;background:var(--paper)">&times;</button><img src="assets/img/logo.png" alt="" style="height:56px;width:auto"><h3 style="font-size:24px;margin-top:16px">Partner and customer login</h3><p style="color:var(--mut);margin:6px 0 20px">Access your projects, documents and support.</p>
+<form id="lgf"><label class="fl">Email<input id="le" type="email" autocomplete="username"></label><label class="fl">Password<input id="lp" type="password" autocomplete="current-password"></label><button class="btn btn-o" type="submit" style="width:100%">Log in</button><p class="fmsg" id="lmsg" aria-live="polite" hidden></p></form></div></dialog>
 
-      const payload = {
-        name: document.getElementById("name").value,
-        email: document.getElementById("email").value,
-        subject: document.getElementById("subject").value,
-        message: document.getElementById("message").value
-      };
-
-      try {
-        const res = await fetch(`${API_URL}/contact`, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(payload)
-        });
-        const data = await res.json();
-
-        if (res.ok) {
-          successMsg.textContent = data.message || "Message sent successfully!";
-          form.reset();
-        } else {
-          errorMsg.textContent = data.detail || "Failed to send message.";
-        }
-      } catch (err) {
-        errorMsg.textContent = "Server not reachable.";
-      } finally {
-        loading.style.display = "none";
-      }
-    });
-  </script>
+<script src="content.js"></script>
+<script src="assets/js/site.js"></script>
 </body>
 </html>
