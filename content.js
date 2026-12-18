@@ -1,7 +1,7 @@
 /* =====================================================================
    HOMI ENERGY WEBSITE CONTENT
    ---------------------------------------------------------------------
-   This is the only file you need to edit to change products, photos,
+   This is the only file we need to edit to change products, photos,
    applications or contact details. You never need to touch index.html.
 
    Rules (only three):
